@@ -1,0 +1,120 @@
+
+
+/* Landing page styles for the public home screen. */
+.home {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(1000px 700px at 20% 20%, rgba(255, 209, 0, 0.28) 0%, transparent 55%),
+    radial-gradient(900px 650px at 80% 30%, rgba(255, 209, 0, 0.18) 0%, transparent 60%),
+    linear-gradient(180deg, #ffffff 0%, #fff7cc 45%, #ffffff 100%);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+.home__bg {
+  position: absolute;
+  inset: -200px;
+  background:
+    radial-gradient(circle at 25% 35%, rgba(0, 0, 0, 0.10), transparent 42%),
+    radial-gradient(circle at 75% 40%, rgba(255, 209, 0, 0.22), transparent 48%),
+    radial-gradient(circle at 55% 78%, rgba(0, 0, 0, 0.08), transparent 58%);
+  filter: blur(18px);
+  opacity: 0.9;
+}
+
+.home__card {
+  position: relative;
+  width: min(560px, 100%);
+  padding: 28px 26px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.14);
+  backdrop-filter: blur(8px);
+}
+
+.home__brand {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.home__logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  color: #0b0b0b;
+  background: linear-gradient(135deg, #ffd100 0%, #ffea80 100%);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+
+.home__title {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.15;
+  color: #0b0b0b;
+}
+
+.home__subtitle {
+  margin: 6px 0 0 0;
+  color: rgba(0, 0, 0, 0.70);
+  font-size: 14.5px;
+}
+
+.home__cta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 18px 0 12px;
+}
+
+.home__btn {
+  text-decoration: none;
+  text-align: center;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease, border-color 120ms ease;
+  user-select: none;
+}
+
+.home__btn:focus-visible {
+  outline: 3px solid rgba(255, 209, 0, 0.9);
+  outline-offset: 3px;
+}
+
+.home__btn--primary {
+  color: #0b0b0b;
+  background: #ffd100;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  box-shadow: 0 12px 26px rgba(255, 209, 0, 0.35);
+}
+
+.home__btn--secondary {
+  color: #0b0b0b;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+}
+
+.home__btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.16);
+}
+
+.home__hint {
+  margin: 0;
+  color: rgba(0, 0, 0, 0.62);
+  font-size: 13px;
+}
